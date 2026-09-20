@@ -6,11 +6,11 @@ Computational Linguistics → Educational Technology → Software Engineering �
 
 ## About Me
 
-I'm an AI Infrastructure Engineer at Ant Group with a master's degree from Zhejiang University.
+I'm a Software Engineer at Ant Group, working on AI infrastructure with a focus on agent systems and evaluation.
 
 My journey into computer science started with Computational Linguistics, where I explored the intersection of language and technology. Over time, this curiosity led me into software engineering, AI systems, and intelligent application development.
 
-Today, I'm particularly interested in AI infrastructure, evaluation, agent systems, and full-stack engineering.
+Today, I'm particularly interested in **agent systems, evaluation, AI infrastructure, and full-stack engineering**.
 
 ## Experience
 
