@@ -2,21 +2,18 @@
 
 > Let your curiosity be greater than your fear.
 
-Computational Linguistics → Educational Technology → Software Engineering → AI Infrastructure
+Computational Linguistics → Educational Technology → Software Engineering → AI & Robotics
 
 ## About Me
 
-I'm a Software Engineer at Ant Group, working on AI infrastructure with a focus on agent systems and evaluation.
+I'm a software engineer interested in full-stack development, AI agents, and the systems behind intelligent applications.
 
-My journey into computer science started with Computational Linguistics, where I explored the intersection of language and technology. Over time, this curiosity led me into software engineering, AI systems, and intelligent application development.
-
-Today, I'm particularly interested in **agent systems, evaluation, AI infrastructure, and full-stack engineering**.
+I'm currently building **Moonfall**, a robotics tabletop game project exploring how AI agents and physical robots can shape gameplay.
 
 ## Experience
 
-* 🔵 Ant Group · APT
-* 🟢 Tencent · WeChat
-* 🟠 Alibaba · Taobao
+- 🟢 Tencent · WeChat
+- 🟠 Alibaba · Taobao
 
 ## Tech Stack
 
@@ -45,8 +42,14 @@ Today, I'm particularly interested in **agent systems, evaluation, AI infrastruc
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="35" width="45" title="MySQL" />
 </div>
 
+**Tools**
+
+<div>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="35" width="45" title="Docker" />
+</div>
+
 ## Beyond Code
 
-* 📷 Photography
-* 🎾 Tennis
-* ✈️ Traveling
+- 📷 Photography
+- 🎾 Tennis
+- ✈️ Traveling
